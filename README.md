@@ -25,8 +25,8 @@ A lightning-fast, modern, and efficient proxy checker written in Rust. Part of t
 ### Build
 First, ensure you have [Rust installed](https://www.rust-lang.org/tools/install).
 ```bash
-git clone https://github.com/ZoniBoy00/vortex_checker.git
-cd vortex_checker
+git clone https://github.com/ZoniBoy00/Vortex-Checker.git
+cd Vortex-Checker
 cargo build --release
 ```
 **Note:** Always use the `--release` flag. Debug builds are significantly slower.
